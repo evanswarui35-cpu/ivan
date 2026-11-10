@@ -1,0 +1,2706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FIRST CLASS CRUZE | Luxury Safari & Travel Experiences in Kenya</title>
+
+<meta name="description" content="Discover Kenya with FIRST CLASS CRUZE. Explore safari adventures, game drives, scenic tours, road trips, hotel bookings and personalised holiday packages.">
+<meta name="theme-color" content="#081b2e">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #081b2e;
+    --navy-light: #102b43;
+    --gold: #c9a45c;
+    --gold-light: #e2c58d;
+    --cream: #f7f4ed;
+    --white: #ffffff;
+    --text: #394653;
+    --muted: #78838c;
+    --border: #e8e3d9;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "DM Sans", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: var(--sans);
+    color: var(--text);
+    line-height: 1.7;
+    background: var(--white);
+}
+
+body, button, input, textarea, select {
+    font-family: var(--sans);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+.container {
+    width: min(1180px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 105px 0;
+}
+
+.eyebrow {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.section-heading {
+    font-family: var(--serif);
+    color: var(--navy);
+    font-size: clamp(38px, 5vw, 54px);
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.center-heading {
+    text-align: center;
+    margin: 0 auto 50px;
+}
+
+.center-heading .section-description {
+    margin: auto;
+}
+
+.gold-text {
+    color: var(--gold);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 25px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid var(--gold);
+    transition: .3s ease;
+}
+
+.btn:hover {
+    background: var(--gold-light);
+    border-color: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border-color: rgba(255,255,255,.7);
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+    border-color: white;
+}
+
+.btn-dark {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+}
+
+.btn-dark:hover {
+    background: var(--navy-light);
+    color: white;
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--navy);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+.logo-image {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    object-position: center;
+    flex-shrink: 0;
+    display: block;
+}
+
+.logo-text strong {
+    display: block;
+    font-size: 16px;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.logo-text small {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #e4e9ed;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-cta {
+    padding: 12px 18px;
+    background: var(--gold);
+    color: var(--navy) !important;
+}
+
+.menu-toggle {
+    display: none;
+    border: 1px solid rgba(255,255,255,.3);
+    background: transparent;
+    color: white;
+    font-size: 24px;
+    padding: 4px 11px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 720px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(4,17,29,.88) 0%, rgba(4,17,29,.58) 52%, rgba(4,17,29,.12) 100%),
+        url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=2200&auto=format&fit=crop") center 55% / cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+    padding: 100px 0;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero-label:before {
+    content: "";
+    width: 38px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(55px, 8vw, 94px);
+    font-weight: 500;
+    line-height: .98;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold-light);
+    font-style: italic;
+}
+
+.hero p {
+    max-width: 580px;
+    color: #e1e5e8;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-top: 1px solid rgba(255,255,255,.2);
+    background: rgba(4,17,29,.38);
+}
+
+.hero-bottom-inner {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero-bottom span {
+    color: var(--gold-light);
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+    background: var(--cream);
+    padding: 27px 0;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.highlight {
+    border-right: 1px solid #ded7c8;
+    padding: 8px 15px;
+}
+
+.highlight:last-child {
+    border: none;
+}
+
+.highlight strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 23px;
+    color: var(--navy);
+}
+
+.highlight span {
+    color: var(--muted);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.about-visual {
+    position: relative;
+    padding: 0 25px 25px 0;
+}
+
+.about-visual img {
+    height: 520px;
+    object-fit: cover;
+}
+
+.about-visual:after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 65%;
+    height: 65%;
+    border-right: 2px solid var(--gold);
+    border-bottom: 2px solid var(--gold);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.about-copy {
+    position: relative;
+    z-index: 1;
+}
+
+.about-copy p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.about-note {
+    margin-top: 25px;
+    padding: 20px 22px;
+    border-left: 3px solid var(--gold);
+    background: var(--cream);
+}
+
+.about-note strong {
+    color: var(--navy);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.about-note span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* SERVICES */
+
+.services {
+    background: var(--navy);
+}
+
+.services .section-heading {
+    color: white;
+}
+
+.services .section-description {
+    color: #aab8c4;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,.13);
+    border: 1px solid rgba(255,255,255,.13);
+}
+
+.service-card {
+    padding: 36px 30px;
+    background: var(--navy);
+    transition: .3s;
+}
+
+.service-card:hover {
+    background: var(--navy-light);
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+    border: 1px solid rgba(201,164,92,.6);
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 23px;
+}
+
+.service-card h3 {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #aab8c4;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* DESTINATIONS */
+
+.destinations {
+    background: var(--cream);
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.destination-card {
+    position: relative;
+    height: 390px;
+    overflow: hidden;
+    background: var(--navy);
+    color: white;
+}
+
+.destination-card img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.09);
+}
+
+.destination-card:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 25%, rgba(4,16,27,.88) 100%);
+}
+
+.destination-info {
+    position: absolute;
+    z-index: 2;
+    bottom: 25px;
+    left: 22px;
+    right: 20px;
+}
+
+.destination-info small {
+    color: var(--gold-light);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.destination-info h3 {
+    font-family: var(--serif);
+    font-size: 29px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.destination-info p {
+    color: #e2e5e8;
+    font-size: 12px;
+}
+
+/* FEATURE */
+
+.feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 500px;
+    background: var(--navy);
+}
+
+.feature-image {
+    min-height: 480px;
+    background: url("https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&auto=format&fit=crop") center/cover;
+}
+
+.feature-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 75px 10%;
+}
+
+.feature-copy .section-heading {
+    color: white;
+}
+
+.feature-copy p {
+    color: #b8c3cd;
+    font-size: 14px;
+    margin-bottom: 25px;
+    max-width: 500px;
+}
+
+/* PACKAGES */
+
+.packages {
+    background: white;
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    border: 1px solid var(--border);
+    background: white;
+    transition: .3s;
+}
+
+.package-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(8,27,46,.1);
+}
+
+.package-image {
+    position: relative;
+    height: 245px;
+    overflow: hidden;
+}
+
+.package-image img {
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.package-card:hover .package-image img {
+    transform: scale(1.06);
+}
+
+.package-tag {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    padding: 8px 12px;
+    text-transform: uppercase;
+}
+
+.package-content {
+    padding: 26px;
+}
+
+.package-content h3 {
+    font-family: var(--serif);
+    font-size: 29px;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.package-content p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.package-price {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.package-content .btn {
+    width: 100%;
+}
+
+/* TRANSPORT */
+
+.transport {
+    background: var(--cream);
+}
+
+.transport-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.transport-visual img {
+    height: 430px;
+    object-fit: cover;
+}
+
+.transport-copy p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.transport-list {
+    list-style: none;
+    margin: 20px 0 30px;
+}
+
+.transport-list li {
+    padding: 11px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.transport-list li:before {
+    content: "✓";
+    color: var(--gold);
+    font-weight: 800;
+    margin-right: 12px;
+}
+
+/* WHY US */
+
+.why-us {
+    background: white;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.why-card {
+    padding: 28px 25px;
+    border-top: 2px solid var(--gold);
+    background: var(--cream);
+}
+
+.why-number {
+    color: var(--gold);
+    font-family: var(--serif);
+    font-size: 37px;
+}
+
+.why-card h3 {
+    color: var(--navy);
+    font-family: var(--serif);
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+.why-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: var(--navy);
+}
+
+.gallery .section-heading {
+    color: white;
+}
+
+.gallery .section-description {
+    color: #aab8c4;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    grid-template-rows: 230px 230px;
+    gap: 13px;
+}
+
+.gallery-item {
+    overflow: hidden;
+}
+
+.gallery-item:first-child {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+/* PROCESS */
+
+.process {
+    background: var(--cream);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.process-step {
+    text-align: center;
+    padding: 20px;
+}
+
+.process-circle {
+    margin: 0 auto 20px;
+    width: 58px;
+    height: 58px;
+    border: 1px solid var(--gold);
+    display: grid;
+    place-items: center;
+    color: var(--navy);
+    font-family: var(--serif);
+    font-size: 25px;
+}
+
+.process-step h3 {
+    color: var(--navy);
+    font-family: var(--serif);
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.process-step p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* HOURS */
+
+.hours {
+    padding: 55px 0;
+    background: var(--gold);
+    text-align: center;
+}
+
+.hours h2 {
+    font-family: var(--serif);
+    color: var(--navy);
+    font-size: 38px;
+}
+
+.hours p {
+    color: var(--navy);
+    font-size: 13px;
+}
+
+/* FAQ */
+
+.faq {
+    background: white;
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+}
+
+.faq-question {
+    width: 100%;
+    background: white;
+    border: none;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 5px;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 700;
+    gap: 20px;
+}
+
+.faq-question span:last-child {
+    color: var(--gold);
+    font-size: 22px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 5px 22px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--cream);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+.contact-panel {
+    background: var(--navy);
+    padding: 42px 35px;
+    color: white;
+}
+
+.contact-panel h3 {
+    font-family: var(--serif);
+    font-size: 33px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.contact-panel > p {
+    color: #aab8c4;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.contact-line {
+    margin-bottom: 22px;
+}
+
+.contact-line small {
+    display: block;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.contact-line a,
+.contact-line span {
+    font-size: 13px;
+    color: white;
+    overflow-wrap: anywhere;
+}
+
+.contact-form {
+    background: white;
+    padding: 42px;
+    box-shadow: 0 8px 30px rgba(8,27,46,.05);
+}
+
+.contact-form h3 {
+    color: var(--navy);
+    font-family: var(--serif);
+    font-size: 33px;
+    margin-bottom: 7px;
+}
+
+.contact-form > p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    border: 1px solid var(--border);
+    padding: 13px;
+    outline: none;
+    font-size: 12px;
+    color: var(--navy);
+    background: white;
+    width: 100%;
+    border-radius: 0;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #051321;
+    color: white;
+    padding: 65px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 45px;
+}
+
+.footer-brand p {
+    color: #9eabb7;
+    font-size: 13px;
+    max-width: 350px;
+    margin-top: 20px;
+}
+
+.footer h4 {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-links span {
+    color: #aab8c4;
+    font-size: 12px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #8d9ba7;
+    font-size: 11px;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 999;
+    background: #20b96a;
+    color: white;
+    padding: 13px 19px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+    transition: .3s;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-4px);
+    background: #159957;
+}
+/* BUSINESS CARD SECTION */
+
+.business-card-section {
+    background: #f7f4ed;
+    padding: 90px 0;
+}
+
+.business-card {
+    max-width: 850px;
+    margin: auto;
+    background: #050505;
+    color: white;
+    padding: 35px;
+    border: 2px solid #c9a45c;
+    box-shadow: 0 15px 45px rgba(0,0,0,.2);
+}
+
+.business-card-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.business-vehicles {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.vehicle-placeholder {
+    min-height: 145px;
+    background: linear-gradient(135deg, #242424, #080808);
+    border: 1px dashed #c9a45c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    color: #e2c58d;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.business-details {
+    border-left: 2px solid #c9a45c;
+    padding-left: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+
+.business-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.business-detail-icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #159957;
+    color: white;
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+.business-detail strong {
+    display: block;
+    color: #e2c58d;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.business-detail a {
+    color: white;
+}
+
+.business-detail a:hover {
+    color: #e2c58d;
+}
+
+.business-name {
+    color: white;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.business-card-divider {
+    height: 9px;
+    margin: 35px -35px;
+    background: linear-gradient(
+        90deg,
+        #159957 0%,
+        #159957 30%,
+        #c9a45c 30%,
+        #c9a45c 75%,
+        #159957 75%,
+        #159957 100%
+    );
+    border-radius: 50%;
+}
+
+.business-logo-placeholder {
+    min-height: 280px;
+    border: 1px dashed #c9a45c;
+    background:
+        radial-gradient(ellipse at center, #263b2a 0%, #101b15 45%, #050505 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    color: #e2c58d;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.business-logo-placeholder strong {
+    display: block;
+    color: white;
+    font-family: var(--serif);
+    font-size: 34px;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px #8c2020;
+}
+.business-director {
+    text-align: center;
+    padding-top: 25px;
+}
+
+.business-director h3 {
+    color: white;
+    font-size: 34px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.35);
+}
+
+.business-director p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #e33b35;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-top: 10px;
+}
+
+.business-director p::before,
+.business-director p::after {
+    content: "";
+    width: 55px;
+    height: 2px;
+    background: #e33b35;
+}
+
+/* BUSINESS CARD RESPONSIVE */
+
+@media(max-width: 600px) {
+    .business-card-section {
+        padding: 55px 0;
+    }
+
+    .business-card {
+        padding: 20px;
+    }
+
+    .business-card-top {
+        grid-template-columns: 1fr;
+    }
+
+    .business-details {
+        border-left: none;
+        border-top: 2px solid #c9a45c;
+        padding: 22px 0 0;
+    }
+
+    .business-card-divider {
+        margin: 25px -20px;
+    }
+
+    .business-logo-placeholder {
+        min-height: 220px;
+    }
+
+    .business-logo-placeholder strong {
+        font-size: 26px;
+    }
+
+    .business-director h3 {
+        font-size: 19px;
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        gap: 40px;
+    }
+}
+
+@media(max-width: 760px) {
+    .section {
+        padding: 75px 0;
+    }
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        padding: 25px 5%;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        border-top: 1px solid rgba(255,255,255,.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-cta {
+        display: inline-block;
+        width: fit-content;
+    }
+
+    .hero {
+        min-height: 670px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding: 75px 0 115px;
+    }
+
+    .hero-bottom-inner {
+        justify-content: center;
+        text-align: center;
+        flex-wrap: wrap;
+        padding: 15px 0;
+        font-size: 9px;
+    }
+
+    .about-grid,
+    .transport-grid,
+    .feature,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-visual img {
+        height: 380px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .package-grid,
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature-image {
+        min-height: 360px;
+    }
+
+    .feature-copy {
+        padding: 65px 7%;
+    }
+
+    .transport-visual img {
+        height: 340px;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 520px) {
+    .container {
+        width: 91%;
+    }
+
+    .logo-text strong {
+        font-size: 13px;
+    }
+
+    .logo-text small {
+        font-size: 8px;
+    }
+    .hero h1 {
+        font-size: 57px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .highlight {
+        border-right: none;
+        border-bottom: 1px solid #ded7c8;
+    }
+
+    .highlight:last-child {
+        border: none;
+    }
+
+    .service-grid,
+    .destination-grid,
+    .package-grid,
+    .why-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        height: 360px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 190px 190px 190px;
+    }
+
+    .gallery-item:first-child {
+        grid-row: auto;
+    }
+
+    .contact-form,
+    .contact-panel {
+        padding: 28px 22px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+    .whatsapp-float {
+        right: 12px;
+        bottom: 12px;
+    }
+}
+/* VEHICLE FLEET */
+
+.vehicle-fleet {
+    background: #f7f7f5;
+}
+
+.fleet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.fleet-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e5e5e5;
+    transition: 0.3s;
+}
+
+.fleet-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.10);
+}
+
+.fleet-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.fleet-info {
+    padding: 18px;
+}
+
+.fleet-info h3 {
+    color: #102b3f;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.fleet-info p {
+    color: #68727b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .fleet-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .fleet-card img {
+        height: 160px;
+    }
+}
+
+@media (max-width: 480px) {
+    .fleet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fleet-card img {
+        height: 220px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+           <img src="images/first-class-logo.jpeg" alt="FIRST CLASS CRUZE Logo" class="logo-image">
+            <span class="logo-text">
+                <strong>FIRST CLASS CRUZE</strong>
+                <small>EXPLORE • EXPERIENCE • ENJOY</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#contact" class="nav-cta">Plan Your Trip</a></li>
+        </ul>
+
+    </div>
+</header>
+<!-- BUSINESS PROFILE -->
+<section class="profile-section">
+    <div class="container">
+        <div class="profile-card">
+
+            <div class="profile-heading">
+                <div>
+                    <h1>FIRST CLASS CRUZE</h1>
+                    <p>Travel Agency · Tour Operator · Travel Services</p>
+                    <span>Wilson Airport, Nairobi, Kenya</span>
+                </div>
+            </div>
+
+            <p class="profile-description">
+                FIRST CLASS CRUZE is a travel and transport company based
+                at Wilson Airport, Nairobi. We arrange airport transfers,
+                chauffeur services, Nairobi city tours, wildlife safaris,
+                scenic tours, road trips and personalised holiday experiences.
+            </p>
+
+            <div class="profile-actions">
+                <a href="tel:+254724788616">☎ Call</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Wilson+Airport+Nairobi"
+                   target="_blank" rel="noopener">⌖ Directions</a>
+                <a href="#home">↗ Website</a>
+            </div>
+
+            <div class="profile-information">
+                <p><strong>Location:</strong> Wilson Airport, off Lang'ata Road, Nairobi</p>
+                <p><strong>Phone:</strong> +254 724 788 616</p>
+                <p><strong>Enquiries:</strong> Welcome every day</p>
+                <p><strong>Pricing:</strong> Contact us for a quotation</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="hero-label">Discover the magic of Kenya</div>
+
+            <h1>
+                Your Journey.<br>
+                Your <span>Adventure.</span><br>
+                First Class.
+            </h1>
+
+            <p>
+                Discover Kenya through unforgettable safari experiences,
+                beautiful destinations and personalised holiday arrangements.
+                Let your next adventure begin with FIRST CLASS CRUZE.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn">Explore Destinations ↗</a>
+                <a href="#contact" class="btn btn-outline">Plan Your Journey</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <div class="container hero-bottom-inner">
+            <div>Based at <span>Wilson Airport, Nairobi</span></div>
+            <div>Explore <span>Kenya</span></div>
+            <div>Travel enquiries <span>Every day</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+
+<section class="highlights">
+    <div class="container highlight-grid">
+
+        <div class="highlight">
+            <strong>Kenya</strong>
+            <span>Our travel destination</span>
+        </div>
+
+        <div class="highlight">
+            <strong>Personalised</strong>
+            <span>Travel arrangements</span>
+        </div>
+
+        <div class="highlight">
+            <strong>Every Day</strong>
+            <span>Enquiry availability</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+    <div class="container about-grid">
+
+        <div class="about-visual">
+            <img
+                src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&auto=format&fit=crop"
+                alt="African safari landscape">
+        </div>
+
+        <div class="about-copy">
+
+            <div class="eyebrow">Welcome to FIRST CLASS CRUZE</div>
+
+            <h2 class="section-heading">
+                Experience Kenya<br>
+                <span class="gold-text">Beyond Expectations.</span>
+            </h2>
+
+            <p>
+                FIRST CLASS CRUZE is a Kenya-based travel and holiday
+                service provider located at Wilson Airport, Nairobi.
+                We help travellers explore destinations across Kenya
+                through travel arrangements and memorable experiences.
+            </p>
+
+            <p>
+                Whether you are interested in a wildlife safari,
+                a scenic road trip, a relaxing coastal escape,
+                hotel accommodation or air transport bookings,
+                we can assist you in planning your journey.
+            </p>
+
+            <div class="about-note">
+                <strong>Our location</strong>
+                <span>Wilson Airport, Nairobi, Kenya.</span>
+            </div>
+
+            <div class="about-note">
+                <strong>Our approach</strong>
+                <span>Personalised travel arrangements based on your destination, preferences and budget.</span>
+            </div>
+
+            <br>
+
+            <a href="#contact" class="btn btn-dark">Get in Touch ↗</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section services" id="services">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">What we offer</div>
+            <h2 class="section-heading">Travel Services <span class="gold-text">Designed Around You</span></h2>
+            <p class="section-description">
+                From exciting wildlife experiences to travel and accommodation
+                arrangements, explore the services available through FIRST CLASS CRUZE.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card">
+                <div class="service-icon">♧</div>
+                <h3>Game Drives</h3>
+                <p>Explore Kenya's national parks and wildlife destinations through planned safari experiences.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">⌁</div>
+                <h3>Scenic Tours</h3>
+                <p>Discover beautiful landscapes, nature attractions and memorable places across Kenya.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🚙</div>
+                <h3>Road Trips</h3>
+                <p>Arrange road trips, group excursions and getaways to destinations that interest you.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">⌂</div>
+                <h3>Hotel Bookings</h3>
+                <p>Get assistance arranging accommodation for holidays, business travel and special trips.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">✈</div>
+                <h3>Air Transport Bookings</h3>
+                <p>Get assistance with flight arrangements and air travel booking enquiries.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">◇</div>
+                <h3>Holiday Packages</h3>
+                <p>Discuss personalised holiday arrangements according to your travel dates and budget.</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+<!-- OUR VEHICLE FLEET -->
+
+<section class="section vehicle-fleet" id="fleet">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">Travel in comfort</div>
+            <h2 class="section-heading">
+                Our Vehicle <span class="gold-text">Fleet</span>
+            </h2>
+            <p class="section-description">
+                Explore Kenya with our executive vehicles and safari transport.
+            </p>
+        </div>
+
+        <div class="fleet-grid">
+
+            <div class="fleet-card">
+                <img src="images/black-alphard.jpg"
+                     alt="Black Toyota Alphard">
+                <div class="fleet-info">
+                    <h3>Black Toyota Alphard</h3>
+                    <p>Executive transport and comfortable travel.</p>
+                </div>
+            </div>
+
+            <div class="fleet-card">
+                <img src="images/white-alphard.jpg"
+                     alt="White Toyota Alphard">
+                <div class="fleet-info">
+                    <h3>White Toyota Alphard</h3>
+                    <p>Luxury transport for private journeys.</p>
+                </div>
+            </div>
+
+            <div class="fleet-card">
+                <img src="images/landcruiser-1.jpg"
+                     alt="Toyota Land Cruiser safari vehicle">
+                <div class="fleet-info">
+                    <h3>Toyota Land Cruiser</h3>
+                    <p>Safari adventures and wildlife tours.</p>
+                </div>
+            </div>
+
+            <div class="fleet-card">
+                <img src="images/landcruiser-2.jpg"
+                     alt="Land Cruiser safari vehicles">
+                <div class="fleet-info">
+                    <h3>Safari Land Cruisers</h3>
+                    <p>Experience Kenya's wildlife destinations.</p>
+                </div>
+            </div>
+
+            <div class="fleet-card">
+                <img src="images/landcruiser-3.jpg"
+                     alt="Land Cruiser on a safari">
+                <div class="fleet-info">
+                    <h3>Wildlife Safari Transport</h3>
+                    <p>Enjoy memorable safari experiences.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>x
+
+<!-- DESTINATIONS -->
+
+<section class="section destinations" id="destinations">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">The beauty of Kenya</div>
+            <h2 class="section-heading">Explore Our <span class="gold-text">Destinations</span></h2>
+            <p class="section-description">
+                From the wild African savannah to beautiful beaches and
+                breathtaking landscapes, discover places worth exploring.
+            </p>
+        </div>
+
+        <div class="destination-grid">
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=900&auto=format&fit=crop" alt="Maasai Mara safari">
+                <div class="destination-info">
+                    <small>Wildlife & Safari</small>
+                    <h3>Maasai Mara</h3>
+                    <p>Discover Kenya's iconic wildlife landscapes.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=900&auto=format&fit=crop" alt="Amboseli landscape">
+                <div class="destination-info">
+                    <small>Wildlife & Scenery</small>
+                    <h3>Amboseli</h3>
+                    <p>Explore beautiful views and wildlife experiences.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900&auto=format&fit=crop" alt="Coastal beach">
+                <div class="destination-info">
+                    <small>Coastal Escape</small>
+                    <h3>Diani Beach</h3>
+                    <p>Enjoy relaxing coastal scenery and ocean views.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&auto=format&fit=crop" alt="Nature scenery">
+                <div class="destination-info">
+                    <small>Nature & Adventure</small>
+                    <h3>Lake Naivasha</h3>
+                    <p>Discover lakeside scenery and nature experiences.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=900&auto=format&fit=crop" alt="Wildlife">
+                <div class="destination-info">
+                    <small>Safari Destination</small>
+                    <h3>Tsavo</h3>
+                    <p>Explore expansive wilderness and wildlife areas.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?w=900&auto=format&fit=crop" alt="Nature landscape">
+                <div class="destination-info">
+                    <small>Nature & Wildlife</small>
+                    <h3>Lake Nakuru</h3>
+                    <p>Experience the beauty of the Rift Valley.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900&auto=format&fit=crop" alt="Forest scenery">
+                <div class="destination-info">
+                    <small>Mountain & Nature</small>
+                    <h3>Mount Kenya</h3>
+                    <p>Discover mountain scenery and outdoor experiences.</p>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=900&auto=format&fit=crop" alt="African landscape">
+                <div class="destination-info">
+                    <small>City Safari</small>
+                    <h3>Nairobi National Park</h3>
+                    <p>Explore a wildlife destination near the capital.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE -->
+
+<section class="feature">
+    <div class="feature-image" role="img" aria-label="African safari scenery"></div>
+
+    <div class="feature-copy">
+        <div class="eyebrow">Your next adventure awaits</div>
+
+        <h2 class="section-heading">
+            Make Every Journey<br>
+            <span class="gold-text">A Memorable One.</span>
+        </h2>
+
+        <p>
+            Whether you are travelling with family, friends or on your own,
+            let us help you discuss a journey that matches your interests.
+            Start with a destination and tell us what you have in mind.
+        </p>
+
+        <a href="#contact" class="btn">Start Planning ↗</a>
+    </div>
+</section>
+
+<!-- PACKAGES -->
+
+<section class="section packages" id="packages">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">Find your next escape</div>
+            <h2 class="section-heading">Discover Our <span class="gold-text">Holiday Experiences</span></h2>
+            <p class="section-description">
+                Explore sample holiday ideas and contact us for a quotation
+                tailored to your travel requirements.
+            </p>
+        </div>
+
+        <div class="package-grid">
+
+            <article class="package-card">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=900&auto=format&fit=crop" alt="Safari holiday">
+                    <span class="package-tag">Safari Experience</span>
+                </div>
+                <div class="package-content">
+                    <h3>Wildlife Safari</h3>
+                    <p>Plan an adventure to selected Kenyan national parks and wildlife reserves.</p>
+                    <div class="package-price">PRICE: REQUEST A QUOTE</div>
+                    <a href="#contact" class="btn">Enquire Now ↗</a>
+                </div>
+            </article>
+
+            <article class="package-card">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900&auto=format&fit=crop" alt="Beach holiday">
+                    <span class="package-tag">Coastal Escape</span>
+                </div>
+                <div class="package-content">
+                    <h3>Coastal Holiday</h3>
+                    <p>Discuss a relaxing coastal getaway with accommodation and travel arrangements.</p>
+                    <div class="package-price">PRICE: REQUEST A QUOTE</div>
+                    <a href="#contact" class="btn">Enquire Now ↗</a>
+                </div>
+            </article>
+
+            <article class="package-card">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&auto=format&fit=crop" alt="Road trip">
+                    <span class="package-tag">Scenic Adventure</span>
+                </div>
+                <div class="package-content">
+                    <h3>Scenic Road Trip</h3>
+                    <p>Plan a journey to beautiful landscapes and nature destinations around Kenya.</p>
+                    <div class="package-price">PRICE: REQUEST A QUOTE</div>
+                    <a href="#contact" class="btn">Enquire Now ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- TRANSPORT -->
+
+<section class="section transport">
+    <div class="container transport-grid">
+
+        <div class="transport-visual">
+            <img src="https://images.unsplash.com/photo-1516939884455-1445c8652f83?w=1100&auto=format&fit=crop" alt="Travel vehicle and adventure">
+        </div>
+
+        <div class="transport-copy">
+            <div class="eyebrow">Getting you there</div>
+
+            <h2 class="section-heading">
+                Travel Arrangements<br>
+                <span class="gold-text">For Your Journey.</span>
+            </h2>
+
+            <p>
+                Transport arrangements are considered according to the
+                requirements of your selected trip and availability.
+                FIRST CLASS CRUZE can organise transport through
+                company-owned vehicles or partner-arranged vehicles,
+                depending on the journey.
+            </p>
+
+            <ul class="transport-list">
+                <li>Transport arrangements for selected trips</li>
+                <li>Road trip and excursion planning</li>
+                <li>Hotel booking assistance</li>
+                <li>Air transport booking assistance</li>
+            </ul>
+
+            <a href="#contact" class="btn btn-dark">Discuss Your Travel Needs ↗</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="section why-us">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">The FIRST CLASS CRUZE approach</div>
+            <h2 class="section-heading">A Better Way to <span class="gold-text">Plan Your Journey</span></h2>
+            <p class="section-description">
+                We focus on understanding your travel needs and helping
+                you explore suitable arrangements.
+            </p>
+        </div>
+
+        <div class="why-grid">
+
+            <article class="why-card">
+                <div class="why-number">01</div>
+                <h3>Personalised Planning</h3>
+                <p>Discuss travel arrangements based on your interests, destination and budget.</p>
+            </article>
+
+            <article class="why-card">
+                <div class="why-number">02</div>
+                <h3>Multiple Services</h3>
+                <p>Get assistance with tours, road trips, hotels and air transport bookings.</p>
+            </article>
+
+            <article class="why-card">
+                <div class="why-number">03</div>
+                <h3>Flexible Quotations</h3>
+                <p>Request a quotation according to the details of your intended journey.</p>
+            </article>
+
+            <article class="why-card">
+                <div class="why-number">04</div>
+                <h3>Kenyan Destinations</h3>
+                <p>Explore wildlife, coastal, mountain and scenic destinations across Kenya.</p>
+            </article>
+
+            <article class="why-card">
+                <div class="why-number">05</div>
+                <h3>Daily Enquiries</h3>
+                <p>Contact us any day to discuss your travel plans and requirements.</p>
+            </article>
+
+            <article class="why-card">
+                <div class="why-number">06</div>
+                <h3>Travel Assistance</h3>
+                <p>Get help discussing the arrangements needed for your selected trip.</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="section gallery">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">A glimpse of Kenya</div>
+            <h2 class="section-heading">Beautiful Places. <span class="gold-text">Unforgettable Experiences.</span></h2>
+            <p class="section-description">
+                Explore the scenery and natural beauty that make Kenya
+                a wonderful place to discover.
+            </p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1000&auto=format&fit=crop" alt="African savannah">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&auto=format&fit=crop" alt="Safari landscape">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800&auto=format&fit=crop" alt="Coastal scenery">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800&auto=format&fit=crop" alt="Wildlife">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&auto=format&fit=crop" alt="Nature destination">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section class="section process">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">Start your adventure</div>
+            <h2 class="section-heading">How to Plan <span class="gold-text">Your Trip</span></h2>
+            <p class="section-description">Getting started is simple. Tell us what you have in mind.</p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-step">
+                <div class="process-circle">01</div>
+                <h3>Choose</h3>
+                <p>Choose a destination or travel service that interests you.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="process-circle">02</div>
+                <h3>Enquire</h3>
+                <p>Send us your travel dates, group size and requirements.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="process-circle">03</div>
+                <h3>Get a Quote</h3>
+                <p>Request a quotation based on your intended arrangements.</p>
+            </div>
+
+            <div class="process-step">
+                <div class="process-circle">04</div>
+                <h3>Confirm</h3>
+                <p>Discuss and confirm the arrangements before your trip.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- AVAILABILITY -->
+
+<section class="hours">
+    <div class="container">
+        <div class="eyebrow" style="color:var(--navy)">We are here to help</div>
+        <h2>Let's Start Planning Your Next Adventure.</h2>
+        <p>Travel enquiries are welcome every day, Monday through Sunday.</p>
+        <br>
+        <a href="https://wa.me/254724788616" target="_blank" rel="noopener" class="btn btn-dark">Chat With Us on WhatsApp ↗</a>
+    </div>
+</section>
+
+<!-- FAQ -->
+
+<section class="section faq" id="faq">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">Need to know more?</div>
+            <h2 class="section-heading">Frequently Asked <span class="gold-text">Questions</span></h2>
+            <p class="section-description">Find answers to some common travel enquiries.</p>
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Where is FIRST CLASS CRUZE located?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    FIRST CLASS CRUZE is located at Wilson Airport, Nairobi, Kenya.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>What travel services do you offer?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    We assist with game drives, scenic tours, road trips,
+                    hotel bookings, air transport bookings and holiday packages.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How can I get package prices?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    Contact us with your preferred destination, travel dates,
+                    number of travellers and budget to request a quotation.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Do you arrange transport?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    Transport arrangements depend on the trip. We can organise
+                    company-owned or partner-arranged vehicles depending on availability
+                    and the journey requirements.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Can I make an enquiry on WhatsApp?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    Yes. You can contact FIRST CLASS CRUZE using the WhatsApp
+                    button on this website or send an email.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>When can I contact FIRST CLASS CRUZE?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    Travel enquiries are welcome every day. Contact us to
+                    discuss your travel plans and arrangements.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+    <div class="container">
+
+        <div class="center-heading">
+            <div class="eyebrow">Your journey starts here</div>
+            <h2 class="section-heading">Let's Plan Something <span class="gold-text">Wonderful.</span></h2>
+            <p class="section-description">
+                Tell us about your travel plans and request a personalised quotation.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-panel">
+
+                <div class="eyebrow">Get in touch</div>
+                <h3>FIRST CLASS CRUZE</h3>
+                <p>We welcome your travel enquiries every day.</p>
+
+                <div class="contact-line">
+                    <small>Our Location</small>
+                    <span>Wilson Airport, Nairobi, Kenya</span>
+                </div>
+
+                <div class="contact-line">
+                    <small>Phone / WhatsApp</small>
+                    <a href="https://wa.me/254724788616" target="_blank" rel="noopener">0724788616</a>
+                </div>
+
+                <div class="contact-line">
+                    <small>Email Address</small>
+                    <a href="mailto:mwangiwarui1983@gmail.com">mwangiwarui1983@gmail.com</a>
+                </div>
+
+                <div class="contact-line">
+                    <small>Availability</small>
+                    <span>Every day, Monday to Sunday</span>
+                </div>
+
+                <div class="contact-line">
+                    <small>Package Prices</small>
+                    <span>Request a personalised quotation</span>
+                </div>
+
+                <a href="https://wa.me/254724788616" target="_blank" rel="noopener" class="btn">WhatsApp Us ↗</a>
+
+            </div>
+
+            <form class="contact-form" id="bookingForm">
+
+                <h3>Travel Enquiry</h3>
+                <p>Complete the details below to send your enquiry directly to WhatsApp.</p>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="customerName">Full Name *</label>
+                        <input type="text" id="customerName" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number *</label>
+                        <input type="tel" id="customerPhone" placeholder="Your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Travel Service *</label>
+                        <select id="service" required>
+                            <option value="">Select a service</option>
+                            <option>Game Drives</option>
+                            <option>Scenic Tours</option>
+                            <option>Road Trips</option>
+                            <option>Hotel Bookings</option>
+                            <option>Air Transport Bookings</option>
+                            <option>Holiday Packages</option>
+                            <option>Other Enquiry</option>
+                        </select>
+                    </div>
+
+                   <div class="form-row">
+    <div class="form-group">
+        <label for="destination">Choose Destination *</label>
+        <select id="destination">
+            <option value="">Choose destination</option>
+            <option value="Maasai Mara">Maasai Mara</option>
+            <option value="Amboseli">Amboseli</option>
+            <option value="Diani Beach">Diani Beach</option>
+            <option value="Lake Naivasha">Lake Naivasha</option>
+            <option value="Tsavo">Tsavo</option>
+            <option value="Lake Nakuru">Lake Nakuru</option>
+            <option value="Mount Kenya">Mount Kenya</option>
+            <option value="Nairobi National Park">Nairobi National Park</option>
+            <option value="Other / Not decided">Other / Not decided</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="customDestination">Or type your preferred destination</label>
+        <input
+            type="text"
+            id="customDestination"
+            placeholder="Enter any destination you want"
+        >
+    </div>
+</div>
+                    <div class="form-group">
+                        <label for="travelDate">Preferred Travel Date</label>
+                        <input type="date" id="travelDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travellers">Number of Travellers *</label>
+                        <input type="number" id="travellers" min="1" placeholder="e.g. 4" required>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="budget">Estimated Budget (KSh)</label>
+                        <input type="text" id="budget" placeholder="Your estimated budget (optional)">
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="message">Additional Information</label>
+                        <textarea id="message" placeholder="Tell us more about your trip, accommodation or transport needs..."></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="btn">Send Enquiry on WhatsApp ↗</button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+<!-- BUSINESS CARD -->
+
+<section class="business-card-section">
+    <div class="container">
+
+        <div class="business-card">
+
+            <div class="business-card-top">
+
+                <!-- VEHICLE IMAGE SPACES -->
+
+                <div class="vehicle-placeholder">
+    <img src="images/white-alphard.jpg" alt="White Toyota Alphard">
+</div>
+
+                   <div class="vehicle-placeholder">
+    <img src="images/black-alphard.jpg" alt="Black Toyota Alphard">
+</div>
+
+                </div>
+
+                <!-- BUSINESS CONTACT DETAILS -->
+
+                <div class="business-details">
+<div class="business-detail">
+    <span class="business-detail-icon">☎</span>
+    <div>
+        <strong>Office Number</strong>
+        <a href="tel:+254793273737">+254 793 273 737</a>
+        <br>
+        <a href="tel:+254724788616">+254 724 788 616</a>
+    </div>
+</div>
+
+                    <div class="business-name">
+                        Francis Mwangi
+                    </div>
+
+ <div class="business-detail">
+    <span class="business-detail-icon">☎</span>
+    <div>
+        <strong>Office Number</strong>
+        <a href="tel:+254793273737">+254 793 273 737</a>
+    </div>
+</div>
+
+                    <div class="business-detail">
+                        <span class="business-detail-icon">✉</span>
+                        <div>
+                            <strong>Email Address</strong>
+                            <a href="mailto:mwangiwarmi1983@gmail.com">
+                                mwangiwarui1983@gmail.com
+                            </a>
+                            <br>
+                            <a href="mailto:firstclasscruzecompanyltd@gmail.com">
+                                firstclasscruzecompanyltd@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="business-detail">
+                        <span class="business-detail-icon">⌖</span>
+                        <div>
+                            <strong>Location</strong>
+                            Wilson Airport, off Lang'ata Rd.
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- GOLD AND GREEN DIVIDER -->
+
+            <div class="business-card-divider"></div>
+
+            <!-- SAFARI LOGO IMAGE SPACE -->
+
+            <div class="business-logo-placeholder">
+                <div>
+                    <strong>FIRST CLASS CRUZE</strong>
+                    <p>
+                        SAFARI LOGO IMAGE SPACE
+                    </p>
+                    <p>
+                        Africa map • Kenya flag • Wildlife • Safari vehicles
+                    </p>
+                </div>
+            </div>
+
+            <!-- DIRECTOR DETAILS -->
+
+            <div class="business-director">
+                <h3>FRANCIS MWANGI</h3>
+                <p>DIRECTOR</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <img src="images/first-class-logo.jpeg" alt="FIRST CLASS CRUZE Logo" class="logo-image">
+                    <span class="logo-text">
+                        <strong>FIRST CLASS CRUZE</strong>
+                        <small>EXPLORE • EXPERIENCE • ENJOY</small>
+                    </span>
+                </a>
+
+                <p>
+                    Discover Kenya through memorable travel experiences,
+                    wildlife adventures, scenic tours and personalised
+                    holiday arrangements.
+                </p>
+            </div>
+
+            <div>
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#packages">Holiday Packages</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact Details</h4>
+                <ul class="footer-links">
+                    <li><span>Wilson Airport, Nairobi</span></li>
+                    <li><a href="tel:+254724788616">0724788616</a></li>
+                    <li><a href="mailto:mwangiwarui1983@gmail.com">mwangiwarui1983@gmail.com</a></li>
+                    <li><span>Available every day for enquiries</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> FIRST CLASS CRUZE. All rights reserved.</span>
+            <span>Discover Kenya in First Class Style.</span>
+        </div>
+
+    </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a class="whatsapp-float"
+   href="https://wa.me/254724788616"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact FIRST CLASS CRUZE on WhatsApp">
+   WhatsApp ↗
+</a>
+
+<script>
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+
+    const opened = navLinks.classList.contains("active");
+
+    menuToggle.setAttribute("aria-expanded", opened);
+    menuToggle.textContent = opened ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// FAQ ACCORDION
+
+document.querySelectorAll(".faq-question").forEach(function(button) {
+    button.addEventListener("click", function() {
+        const item = button.parentElement;
+        const isOpen = item.classList.contains("open");
+
+        document.querySelectorAll(".faq-item").forEach(function(faq) {
+            faq.classList.remove("open");
+            faq.querySelector(".faq-question span:last-child").textContent = "+";
+        });
+
+        if (!isOpen) {
+            item.classList.add("open");
+            button.querySelector("span:last-child").textContent = "−";
+        }
+    });
+});
+
+// WHATSAPP ENQUIRY FORM
+
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("customerName").value.trim();
+    const phone = document.getElementById("customerPhone").value.trim();
+    const service = document.getElementById("service").value;
+    const destination = document.getElementById("destination").value;
+    const date = document.getElementById("travelDate").value || "Not specified";
+    const travellers = document.getElementById("travellers").value;
+    const budget = document.getElementById("budget").value.trim() || "Not specified";
+    const message = document.getElementById("message").value.trim() || "No additional details";
+
+    const enquiry =
+        "Hello FIRST CLASS CRUZE! I would like to make a travel enquiry.\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Service: " + service + "\n" +
+        "Destination: " + destination + "\n" +
+        "Preferred Travel Date: " + date + "\n" +
+        "Number of Travellers: " + travellers + "\n" +
+        "Estimated Budget: " + budget + "\n" +
+        "Additional Information: " + message;
+
+    const whatsappURL =
+        "https://wa.me/254724788616?text=" + encodeURIComponent(enquiry);
+
+    window.open(whatsappURL, "_blank");
+});
+</script>
+
+</body>
+</html>
