@@ -1,4 +1,3 @@
-alert("NI SCAM JavaScript is connected!");
 
 /* =========================================
    NI SCAM? - SCAM DETECTION ENGINE
